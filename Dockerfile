@@ -7,10 +7,10 @@ COPY src ./src
 RUN mvn -B clean package -DskipTests
 
 # Stage 2: Run the JAR on a slim Java 17 JRE runtime
-FROM eclipse-temurin:17-jre-alpine
+FROM eclipse-temurin:17-jre-jammy
 WORKDIR /app
 
-RUN addgroup -S shopcalc && adduser -S shopcalc -G shopcalc
+RUN groupadd -r shopcalc && useradd -r -g shopcalc shopcalc
 COPY --from=build /app/target/shopcalc.jar /app/shopcalc.jar
 
 ENV REG_NO=unknown
