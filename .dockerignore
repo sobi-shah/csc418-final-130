@@ -1,0 +1,15 @@
+.git
+.gitignore
+.dockerignore
+target/
+README.md
+*.md
+*.log
+.env
+.env.*
+*.pem
+*.key
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
