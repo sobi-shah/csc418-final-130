@@ -1,0 +1,43 @@
+# Maven build output
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# Java compiled files & logs
+*.class
+*.log
+hs_err_pid*
+replay_pid*
+
+# Secrets, environment variables, and keys
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.jks
+*.pfx
+id_rsa
+id_ed25519
+credentials*
+secrets*
+
+# IDE / editor files
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
